@@ -1,4 +1,3 @@
-hi there!
 🎓 Computer Science Major — currently in my 7th semester
 💻 Comfortable building frontend interfaces with modern web technologies
 🚀 Actively learning backend development through the MERN stack (MongoDB, Express, React, Node.js)
