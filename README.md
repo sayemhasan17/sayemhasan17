@@ -37,6 +37,3 @@ Front-end dev & CS student — learning in school, vibeslopping in my free time.
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sayemhasan17&theme=tokyonight&hide_border=true&title_color=2f81f7&icon_color=2f81f7&bg_color=0d1117" alt="GitHub Streak" height="160" />
-</div>
