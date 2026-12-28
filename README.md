@@ -23,7 +23,7 @@ Front-end dev & CS student — learning in school, vibeslopping in my free time.
 
 | Project | Description | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| **Developer Portfolio** | Personal editorial portfolio showcasing web experiments and UI work. | React, Tailwind CSS, Vite | [Repo](#) · [Live](#) |
+| **Developer Portfolio** | Personal editorial portfolio showcasing web experiments and UI work. | React, Tailwind CSS, Vite | [Repo](https://github.com/sayemhasan17/sayem-xp) · [Live](https://sayem-xp-site.vercel.app/room) |
 | **Ravel (Crochet Website)** | Custom storefront concept built with a focus on clean layout and styling. | HTML, CSS, JavaScript | [Repo](https://github.com/sayemhasan17/ravel-website) · [Live](https://ravel-website-one.vercel.app/) |
 | **Loopwell** | Web project focused on clean, responsive front-end design. | React, Tailwind CSS, Vite | [Repo](https://github.com/sayemhasan17/loopwell) · [Live](https://loopwell-run.vercel.app/) |
 
